@@ -506,15 +506,6 @@ QUENNE builds upon and contributes to:
 · Linux Kernel - Core system integration
 · ROS 2 - Robotics middleware
 
-Funding & Support
-
-This research was supported by:
-
-· Japan Science and Technology Agency (JST) CREST Grant
-· New Energy and Industrial Technology Development Organization (NEDO)
-· Japan Society for the Promotion of Science (JSPS) KAKENHI
-· Private research grants from technology partners
-
 ---
 
 ⚠️ Disclaimer
